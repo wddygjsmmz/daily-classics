@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-09",
+  "title": "《奥菲欧》托卡塔",
+  "original": "L’Orfeo, SV 318: Toccata",
+  "composer": "克劳迪奥·蒙特威尔第",
+  "latin": "Claudio Monteverdi",
+  "period": "巴洛克早期",
+  "genre": "歌剧开场号曲",
+  "duration": 90,
+  "summary": "帷幕升起前，号角为何要奏三遍？听一段九十秒的宫廷信号，怎样把观众从现实带进歌剧。",
+  "articleTitle": "在故事开始之前，音乐先让所有人抬头",
+  "article": [
+    "1607年2月24日，蒙特威尔第的《奥菲欧》在曼图亚的学院团体前演出。题材来自俄耳甫斯进入冥府寻找欧律狄刻的神话，词作者是小亚历山德罗·斯特里焦。它不是历史上第一部歌剧，却是最早持续进入现代舞台的歌剧杰作之一。",
+    "歌剧真正开口讲故事前，先响起托卡塔。1609年出版总谱明确指示：帷幕升起前，以所有乐器奏三次；若小号加弱音器，则整体提高一个全音。三次重复不是后世演奏者为了凑长度，而是写进源头的舞台动作。",
+    "这种号角声与曼图亚宫廷的权力仪式有关。高声部奏华丽号曲，低声部维持简单支撑，功能首先是召集注意、宣布演出开始。它不像十九世纪序曲那样预告全部剧情，更像跨越现实与舞台的门槛。",
+    "重复让我们有机会学习配器。第一次先记住轮廓；第二次听高音号角的呼应与低部持续；第三次比较力度、装饰和空间感。材料近似不变，观众的注意状态却已经改变，这就是仪式性音乐的力量。",
+    "蒙特威尔第身处文艺复兴复调传统与巴洛克戏剧表达的交界。他在《奥菲欧》中让独唱、合唱、舞曲和器乐色彩服务剧情。托卡塔很短，却把新兴歌剧与旧有宫廷号乐连在一起，显示历史转型往往不是把过去全部丢掉。",
+    "本录音约九十秒，三次陈述清楚可辨。听到最后，不必寻找复杂发展；真正的变化发生在你身上：从闲谈者变成准备进入故事的听众。"
+  ],
+  "about": "五声部号乐托卡塔，按1609年总谱指示在帷幕升起前奏三次。三遍材料基本相同，每遍由号角花奏、重复音与低部支撑构成，第三遍后以明确收束进入歌剧。本页录音遵循三次陈述。",
+  "sections": [
+    {
+      "label": "第一次号响：记住门槛",
+      "start": 0,
+      "text": "先听高音号角的短促花奏和低声部支撑。不要寻找歌剧人物，把它当作对全场注意力的召集，感受声音如何建立庄严空间。"
+    },
+    {
+      "label": "第二次陈述：分开声部",
+      "start": 29.82,
+      "text": "相同材料再来时，主动把高音呼应与低部持续分开听。比较第一次的陌生与此刻的可预测，体会重复怎样让仪式变得确定。"
+    },
+    {
+      "label": "第三次陈述：等待帷幕",
+      "start": 63.55,
+      "text": "第三遍开始后，留意演奏力度与空间回响的细微差别。知道终点将到，却继续跟住每次号角回答，感受期待被延长。"
+    },
+    {
+      "label": "最后收束：现实让位给舞台",
+      "start": 84,
+      "text": "末尾几个明确音型把号曲关合。保持注意直到余响消失，想象帷幕即将升起；情绪重点是准备进入，而不是故事已经结束。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Orfeo_-_Toccata.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Orfeo_-_Toccata.ogg",
+  "credit": "演奏及录音：Trisdee na Patalung，2005年。",
+  "license": "公有领域录音；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "timingNote": "完整录音实测90.035秒并全程解码通过。对照1609年总谱“三次”指示，并以本录音波形互相关核对三次陈述入口：0、29.82、63.55秒；84秒为第三遍终止式入口，均为约±0.3秒的近似边界，仅适用于本录音。",
+  "sources": [
+    {
+      "label": "JSCM研究：1609年总谱的三次演奏指示及宫廷号乐语境",
+      "url": "https://sscm-jscm.org/jscm-issues/volume-25-no-1/till-a-free-and-knightly-art/"
+    },
+    {
+      "label": "JSCM年表：1607年2月24日曼图亚首演",
+      "url": "https://sscm-jscm.org/jscm-issues/volume-18-no-1/claudio-monteverdi-a-chronology/"
+    },
+    {
+      "label": "IMSLP：《奥菲欧》总谱",
+      "url": "https://imslp.org/wiki/L%27Orfeo,_SV_318_(Monteverdi,_Claudio)"
+    },
+    {
+      "label": "Commons：本页录音与公有领域说明",
+      "url": "https://commons.wikimedia.org/wiki/File:Orfeo_-_Toccata.ogg"
+    }
+  ],
+  "timingAudio": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Orfeo_-_Toccata.ogg"
+}

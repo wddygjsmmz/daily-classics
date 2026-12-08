@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-07",
+  "title": "升C小调前奏曲",
+  "original": "Prelude in C-sharp minor, Op. 3 No. 2",
+  "composer": "谢尔盖·拉赫玛尼诺夫",
+  "latin": "Sergei Rachmaninoff",
+  "period": "浪漫主义晚期",
+  "genre": "钢琴独奏 · 前奏曲",
+  "duration": 228,
+  "summary": "由作曲家本人演奏：三记钟声般的和弦，怎样长成狂风骤雨，再以更沉重的姿态归来？",
+  "articleTitle": "十九岁的成名作，如何成为作曲家一生甩不掉的影子",
+  "article": [
+    "1892年，十九岁的拉赫玛尼诺夫刚从莫斯科音乐学院毕业不久，写下《幻想小品集》Op.3。第二首升C小调前奏曲在9月的莫斯科电气展览会上由他亲自首演，很快成为最受欢迎的作品之一，也成为听众在每场音乐会上反复索要的曲目。",
+    "早期国际版权制度没有给他带来与名声相称的收入，而这首小品又不断遮住其他作品。后来他对没完没了的点播感到厌倦，却仍常把它列入节目。今天选择作曲家本人约1920年的演奏，能听见他如何处理自己的“招牌”：速度并非僵硬，巨大和弦之间保留弹性。",
+    "开头三音动机像钟声，低音与高音相隔很远，中间留下空旷。作品后来有“莫斯科钟声”等称呼，但把它当作经证实的创作场景要谨慎。可以确认的是，和弦的音域、重复和共鸣确实制造出钟鸣般的听觉效果。",
+    "中段Agitato让细小音型不断加速、交叠，两手织体从暗流变成风暴。这里的困难不只是弹得快，而是保持内在线条：快速音群朝着高潮移动，不应变成均匀噪声。开头材料回归时，以四行谱写出的巨型和弦把钢琴推到近似管弦乐的规模。",
+    "形式非常清楚：庄严开头—激动中段—扩大回归。简洁布局加上极端音响，使它成为晚期浪漫主义钢琴写作的缩影。它没有开创新流派，却展示钢琴如何凭十指模拟钟声、合唱与整支乐队。",
+    "请比较开头与回归：音高材料相近，经历中段后却完全改变心理重量。结构本身就在叙事，不需要替它编一场灾难。"
+  ],
+  "about": "升C小调、4/4拍，Lento—Agitato—Tempo I的三段结构。开头以三音动机和宽广和弦构成，中段快速音型逐步增强，主段以巨大和弦回归，尾声渐弱沉入低音。本页为拉赫玛尼诺夫本人完整录音。",
+  "sections": [
+    {
+      "label": "三记钟声",
+      "text": "让每个和弦的余响自然消散，再找上声部哀歌般的线条。感受宽音域怎样制造空间，不要急着把声音塞满。"
+    },
+    {
+      "label": "不安开始运动",
+      "text": "Agitato进入后，抓住快速音群的方向而非每个音。听两手如何轮换推动，体会焦虑由内部积累，不是突然换曲。"
+    },
+    {
+      "label": "风暴逼近",
+      "text": "音量、密度和音域同时增长时，辨认隐藏在快速织体中的重音。感受控制逐渐接近极限，却仍朝明确高潮前进。"
+    },
+    {
+      "label": "巨型回归与远去",
+      "text": "开头动机以更厚和弦回来。比较第一次的空旷与此刻的压迫；随后跟低音和余响逐渐消失，体会力量用沉默结束。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sergei_Rachmaninoff_performs_Rachmaninoff%27s_Prelude_in_C_sharp_minor%2C_Op._3.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_performs_Rachmaninoff%27s_Prelude_in_C_sharp_minor%2C_Op._3.ogg",
+  "credit": "钢琴：Sergei Rachmaninoff；约1920年录音；来源：美国国家公园管理局Menlo Park档案。",
+  "license": "公有领域录音；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "timingNote": "Commons元数据标明完整时长227.908秒。下载验证遇到Wikimedia临时限流；页面及原始文件地址可访问，但本次未完成本地全程解码，也未填写同步时间。",
+  "sources": [
+    {
+      "label": "Henle：1892年出版与作品传播",
+      "url": "https://www.henle.de/us/Prelude-c-sharp-minor-op.-3-no.-2/HN-1211"
+    },
+    {
+      "label": "IMSLP：Op.3作品目录、首演与乐谱",
+      "url": "https://imslp.org/wiki/Morceaux_de_Fantaisie,_Op.3_(Rachmaninoff,_Sergei)"
+    },
+    {
+      "label": "Commons：作曲家本人录音与公有领域说明",
+      "url": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_performs_Rachmaninoff%27s_Prelude_in_C_sharp_minor%2C_Op._3.ogg"
+    }
+  ]
+}

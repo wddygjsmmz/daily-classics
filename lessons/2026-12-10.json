@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "title": "《天鹅湖》第二幕场景",
+  "original": "Swan Lake, Op. 20: Act II, No. 10 Scène",
+  "composer": "彼得·伊里奇·柴可夫斯基",
+  "latin": "Pyotr Ilyich Tchaikovsky",
+  "period": "浪漫主义",
+  "genre": "芭蕾舞剧管弦乐场景",
+  "duration": 150,
+  "summary": "双簧管唱出的天鹅主题，为什么一出现就带着命运感？听旋律怎样从湖面独白扩展成整支乐队的悲剧。",
+  "articleTitle": "一只天鹅还没有起舞，乐队已经说出她的命运",
+  "article": [
+    "1875年，莫斯科帝国剧院委托柴可夫斯基创作《天鹅湖》。他在次年完成总谱，1877年于莫斯科大剧院首演。早期制作并不成功；作曲家去世后，彼季帕与伊万诺夫等人在圣彼得堡重塑舞剧，1895年版本成为后世许多演出的基础。",
+    "今天听的是原谱第二幕第10号“场景”。王子来到夜色中的湖边，奥杰塔及被魔法变成天鹅的少女们出现。具体舞台版本会改变动作与次序，但音乐开头的双簧管主题已成为整部芭蕾最重要的身份标志之一。",
+    "主题先由双簧管在不安伴奏上唱出，旋律含有上行呼唤和下行叹息。它不是单纯“漂亮”：伴奏持续波动，和声迟迟不稳定，让歌唱同时带着脆弱和警觉。随后弦乐接过并扩大主题，个人声音变成整片湖面的情绪。",
+    "芭蕾音乐在柴可夫斯基手中不只是给舞步计数。主题会跨场景回归，帮助观众记住人物、魔法与命运关系；管弦乐还承担舞台无法直接说出的心理内容。这种交响化写法是《天鹅湖》后来被重新认识的重要原因。",
+    "1895年复排改变了部分乐曲顺序，并由德里戈参与修订，所以现代观众熟悉的《天鹅湖》不完全等于1877年原貌。本页标题与编号按原作第10号，录音则是1933年巴比罗利指挥伦敦爱乐的历史版本。",
+    "听主题第一次出现时，可以感到孤独；它被乐队放大时，也可能感到命运逼近。这些是合理体验。更具体的线索是音色与规模：双簧管、弦乐、铜管如何把同一轮廓从独白变成集体陈述。"
+  ],
+  "about": "第二幕第10号Scène，Moderato。开头以低声部波动和双簧管天鹅主题构成，随后旋律由弦乐接过并扩展；中段力度、音区与配器扩大，主题以更强形态出现，最后形成短促收束。本页为完整第10号历史录音，不等同于整部《天鹅湖》组曲。",
+  "sections": [
+    {
+      "label": "湖面上的双簧管",
+      "text": "先听低声部的持续波动，再锁定双簧管长句。用手画出旋律上行与下行，感受优美与不安为何同时存在。"
+    },
+    {
+      "label": "弦乐接过主题",
+      "text": "主题换到弦乐后，比较音色从单独木管到群体弓弦的变化。注意伴奏没有停止，体会个人独白逐渐被环境包围。"
+    },
+    {
+      "label": "乐队扩大命运感",
+      "text": "力度和音域增长时，不要只等高潮。分辨铜管、低弦与高弦各自增加的重量，感受主题从人物标志变成悲剧预兆。"
+    },
+    {
+      "label": "强烈回声与收束",
+      "text": "熟悉轮廓以更浓配器回来后，听句尾如何压缩并结束。保持到最后落点，体会场景虽然短，故事的核心冲突已经被提出。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg",
+  "credit": "London Philharmonic Orchestra；指挥：John Barbirolli；HMV，1933年7月22日录音；来源CHARM。",
+  "license": "公有领域录音；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "timingNote": "Commons元数据标明完整时长150秒。下载验证遇到Wikimedia临时限流，本次未完成全程本地解码，故未填写同步时间。",
+  "sources": [
+    {
+      "label": "Mariinsky：1877年首演、1895年复排与剧情",
+      "url": "https://prim.mariinsky.ru/en/playbill/repertoire/ballet/swan_lake/"
+    },
+    {
+      "label": "IMSLP：Op.20原作编号与总谱",
+      "url": "https://imslp.org/wiki/Swan_Lake,_Op.20_(Tchaikovsky,_Pyotr_Ilyich)"
+    },
+    {
+      "label": "Atlanta Ballet双簧管谱例：第二幕第10号开头",
+      "url": "https://atlanta-ballet.imgix.net/assets/Oboe-EH-Audition-Repertoire-2024-v2_7.1.24.pdf#page=5"
+    },
+    {
+      "label": "Commons：Barbirolli历史录音与公有领域说明",
+      "url": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg"
+    }
+  ]
+}

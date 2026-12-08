@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "title": "悼念公主的帕凡舞曲",
+  "original": "Pavane pour une infante défunte, M. 19",
+  "composer": "莫里斯·拉威尔",
+  "latin": "Maurice Ravel",
+  "period": "印象主义时期的法国音乐",
+  "genre": "钢琴独奏 · 帕凡舞曲",
+  "duration": 308,
+  "summary": "它不是一首真实葬礼挽歌。跟随缓慢舞步，听拉威尔怎样用节制、留白与回声，想象一幅遥远的宫廷肖像。",
+  "articleTitle": "一位从未存在的公主，为什么让音乐如此真实",
+  "article": [
+    "1899年，仍在巴黎音乐学院学习的拉威尔写下《悼念公主的帕凡舞曲》。标题很容易让人想象一位早逝公主和悲伤葬礼，但拉威尔后来提醒听众，不要把它戏剧化：他迷恋的是法语标题的音响和帕凡舞的古老气质，而不是某个真实孩子的死亡。",
+    "帕凡原是十六世纪宫廷舞蹈，步伐庄重、速度舒缓。拉威尔并没有复原一场历史演出，而是像画家借旧服饰创造现代肖像：旋律带着古意，和声与钢琴音色却属于十九世纪末的巴黎。所谓“公主”更接近委拉斯开兹画中可能起舞的人物，是被想象出来的过去。",
+    "拉威尔当时跟随福雷学习，并把作品题献给温纳雷塔·辛格公主。它后来大受欢迎，1910年由作曲家亲自配器。流行也让他有些不耐烦；他批评作品形式过于传统，并反对演奏者把它拖得过慢。听这首曲子，沉静不等于停滞，舞步必须仍能前行。",
+    "开头旋律像有人在远处平静地说话，内声与低音留出宽阔空间。重复出现时，和声换了光线，装饰音也改变触感。这里可认识“音色性和声”：和弦不只负责把音乐推向终点，也像色块一样让同一旋律显得更近、更远或更朦胧。",
+    "拉威尔常被归入印象主义，但他本人对标签并不完全认同。这首早期作品既有清晰句法，也有精细色彩，显示法国音乐如何在浪漫主义之后重新追求克制、轮廓和声音本身。它不是革命宣言，却预告了拉威尔后来对古典形式与现代音色的双重兴趣。",
+    "可以把悲伤当作个人感受，却不要把它当成被史料证明的剧情。真正值得听的是：旋律每次回来都没有原样复制，记忆因此像被时间改变。"
+  ],
+  "about": "单乐章钢琴小品，采用缓慢帕凡舞的步态。可按“主旋律—对比材料—主旋律变形回归—扩展与尾声”聆听；旋律数次回来，和声、音区和装饰随之改变。本页为Thérèse Dussaut钢琴独奏完整录音。",
+  "sections": [
+    {
+      "label": "第一次走出舞步",
+      "text": "听开头旋律的宽阔间距与从容节拍。不要把速度听成停顿，试着在心里走出稳定步伐，体会端庄中保留的呼吸。"
+    },
+    {
+      "label": "对比材料靠近",
+      "text": "旋律更活跃、内声更丰富时，注意声音如何从远景走近。比较连奏与轻触的差异，感受记忆开始有了温度。"
+    },
+    {
+      "label": "熟悉旋律换了光线",
+      "text": "认出开头轮廓后，不要只说“重复”。听和声与音区的变化，观察同一句话怎样显得更深、更柔，也更像回望。"
+    },
+    {
+      "label": "尾声把距离重新拉开",
+      "text": "临近结束时追踪渐弱与停留，听钢琴如何让余音承担叙事。体会并非崩溃的悲痛，而是舞步退远后留下的空白。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg",
+  "credit": "钢琴：Thérèse Dussaut；作曲：Maurice Ravel；录音来自Pandora Music。",
+  "license": "CC BY-SA 2.0（录音）；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "timingNote": "完整录音实测308.300秒并全程解码通过。未能把本演奏的自由速度与乐谱段落可靠对齐，故省略同步时间。",
+  "sources": [
+    {
+      "label": "洛杉矶爱乐：1899年钢琴版、1910年配器及标题解释",
+      "url": "https://www.laphil.com/works/pavane-for-a-dead-princess"
+    },
+    {
+      "label": "IMSLP：M.19钢琴谱与管弦乐谱",
+      "url": "https://imslp.org/wiki/Pavane_pour_une_infante_d%C3%A9funte_(Ravel,_Maurice)"
+    },
+    {
+      "label": "Commons：Dussaut录音与许可",
+      "url": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg"
+    }
+  ]
+}

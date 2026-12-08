@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-06",
+  "title": "第五交响曲第四乐章“小柔板”",
+  "original": "Symphony No. 5: IV. Adagietto",
+  "composer": "古斯塔夫·马勒",
+  "latin": "Gustav Mahler",
+  "period": "浪漫主义晚期",
+  "genre": "交响曲慢乐章 · 弦乐与竖琴",
+  "duration": 621,
+  "summary": "没有铜管与打击乐，只剩弦乐和竖琴。听一封可能写给阿尔玛的音乐情书，怎样从私语走向巨大呼吸。",
+  "articleTitle": "不是葬礼，而是一封没有文字的信",
+  "article": [
+    "今天的“小柔板”常伴随悼念场合和电影《魂断威尼斯》，因此很多人先把它听成死亡音乐。作品诞生时的线索却指向另一方向：马勒1901年结识阿尔玛·辛德勒，指挥家门格尔贝格后来在总谱上写道，这一乐章是马勒给阿尔玛的爱情宣言。",
+    "这段说法来自与马勒夫妇关系密切的门格尔贝格，而阿尔玛日记没有直接记录那份音乐手稿，因此应当称为有重要见证支持的解释，而不是无争议事实。确定无疑的是，马勒在庞大的第五交响曲中突然撤去管乐和打击乐，只留下弦乐与竖琴。",
+    "竖琴以分解和弦提供呼吸，第一小提琴唱出长线条。音乐并不靠明确节拍前进，而靠延迟解决：某些音在和声变化后仍被保留，形成悬挂，再缓慢落向稳定音。这种“延宕”让渴望成为可听见的时间。",
+    "中部情绪扩大，弦乐声部逐层加入，旋律向高处推进。高潮并非简单变响，它来自此前漫长克制被释放。随后音乐退回更私密的语气，结尾没有胜利式宣告，而像双方终于在同一呼吸中停下。",
+    "马勒的交响曲常容纳进行曲、民歌、讽刺与哲学冲突；这一个短编制乐章却以极少材料产生巨大尺度。它既继承浪漫主义歌唱性，也通过极端速度弹性和声部密度，走向二十世纪的心理时间。",
+    "你可以把它听成爱情、告别或沉思，但请把联想与证据分开。先追踪悬挂音何时解决、竖琴何时托起弦乐、高潮怎样抵达，再决定音乐对你说了什么。"
+  ],
+  "about": "第五交响曲第四乐章，Sehr langsam（很慢），仅用弦乐与竖琴。可听成开篇私语、材料扩展、中央高潮、回落与宁静尾声；它在全曲中连接尖锐的谐谑曲与明亮终乐章。本页为Peabody Symphony Orchestra完整录音。",
+  "sections": [
+    {
+      "label": "竖琴打开空间",
+      "text": "先听竖琴分解和弦，再跟第一小提琴长线条。不要急着数拍，关注一句话需要多长时间呼吸，体会亲密来自留白。"
+    },
+    {
+      "label": "悬挂与解决",
+      "text": "留意某些长音在和声改变后仍不移动，稍后才落稳。感受期待怎样被延长，温柔中为何始终带着不安。"
+    },
+    {
+      "label": "中央高潮",
+      "text": "声部逐层加厚、旋律向高处推进时，分辨音量之外的变化：更多弦乐加入、更宽音域展开，情绪由私语变成坦白。"
+    },
+    {
+      "label": "回落与停息",
+      "text": "高潮后听竖琴和弦乐如何重新稀疏。跟住最后几次延宕与解决，让安静成为完成，而非声音不足。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Mahler_Symphony_No._5%2C_IV._Adagietto.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_No._5%2C_IV._Adagietto.ogg",
+  "credit": "Peabody Symphony Orchestra，2006年11月19日录音。",
+  "license": "CC0（录音）；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "timingNote": "完整录音实测621.271秒并全程解码通过。自由速度显著，未能在本演奏中可靠校准谱面段落，故不填同步时间。",
+  "sources": [
+    {
+      "label": "Aspen Music Festival：门格尔贝格批注及证据限度",
+      "url": "https://www.aspenmusicfestival.com/program_notes/view/mahler-symphony-no.-5-in-c-sharp-minor"
+    },
+    {
+      "label": "IMSLP：第五交响曲总谱",
+      "url": "https://imslp.org/wiki/Symphony_No.5_(Mahler,_Gustav)"
+    },
+    {
+      "label": "Commons：Peabody录音与CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_No._5%2C_IV._Adagietto.ogg"
+    }
+  ]
+}

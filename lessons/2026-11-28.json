@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-28",
+  "title": "《春》第一乐章",
+  "original": "Concerto in E major, Op. 8 No. 1, RV 269 “La primavera”: I. Allegro",
+  "composer": "安东尼奥·维瓦尔第",
+  "latin": "Antonio Vivaldi",
+  "period": "巴洛克",
+  "genre": "小提琴协奏曲 · 标题音乐",
+  "duration": 215,
+  "summary": "鸟鸣、流水、雷雨都写进了乐谱：先跟随春天的回归句，再听独奏小提琴怎样把自然景象变成动作。",
+  "articleTitle": "一张乐谱怎样让春天开口说话",
+  "article": [
+    "1725年，阿姆斯特丹出版了一套十二首小提琴协奏曲，题为《和声与创意的试验》。开头四首分别写春、夏、秋、冬，就是今天所说的《四季》。维瓦尔第把“严谨的和声”与“自由的想象”并列在标题中，仿佛主动提出一道难题：音乐既要有清楚结构，也要让听者看见风景。",
+    "维瓦尔第长期与威尼斯慈善院兼音乐学校仁爱院合作，为院中的年轻女乐手写作、排练和演出。这样的工作让他非常熟悉弦乐器的速度、色彩和舞台效果。《春》不是随手记录自然，而是写给训练有素的独奏者与合奏队的协奏曲；小提琴一面模仿鸟鸣，一面仍在与乐队展开有秩序的对话。",
+    "出版乐谱附有十四行诗，段落字母还对应到具体音乐。第一乐章依次写春天来临、鸟儿歌唱、微风中的泉水，以及骤来的雷电；风暴过去，鸟鸣重新出现。诗的作者没有定论，可能是维瓦尔第本人。我们能确认音乐与文字被有意对照，却不必把每个颤音都认作某一种鸟。",
+    "最容易抓住的是乐队反复奏出的明亮句子。它像路标，每当独奏小提琴跑远、模仿鸟声或卷入雷雨，熟悉的齐奏就把结构重新收拢。这种独奏与全奏交替的组织常称“回归曲式”或ritornello。入门时不必背术语，只要问自己：现在是谁在说话，熟悉的开场有没有回来？",
+    "这首音乐在巴洛克协奏曲史上的地位，不只因为旋律好记。它把标题、诗句、乐谱标记与纯器乐结构紧密结合，让描写性声音仍然服从协奏曲的张力。后世所谓“标题音乐”并非由它单独开创，但《四季》成为最清楚、最有生命力的早期范例之一。",
+    "听到雷声时，你可能感到紧张；鸟鸣回来时，也可能感到释然。这些体验由声音触发，却不是唯一答案。更值得追踪的是：同一支乐队怎样在几分钟内从庆典变成乌云，再让春日主题重新站稳。"
+  ],
+  "about": "单乐章Allegro，属于三乐章协奏曲《春》的第一乐章。结构以明亮的乐队回归句为骨架，穿插鸟鸣、流水与雷雨等独奏段；风暴之后，鸟鸣及开场材料重现，最后由全奏收束。本页播放John Harrison与Wichita State University Chamber Players的完整第一乐章。",
+  "sections": [
+    {
+      "label": "春天的路标",
+      "text": "先记住乐队整齐、明亮的开场句。轻点稳定拍子，比较齐奏的厚度与独奏小提琴随后更灵活的声音；这份明朗不是静止景色，而是庆典般的出发。"
+    },
+    {
+      "label": "鸟鸣与流水",
+      "text": "独奏小提琴在高处以短句互相应答，随后连续音型更平顺。把注意力从音高移到动作：哪些声音像呼唤，哪些像持续流动？体会好奇与舒展交替出现。"
+    },
+    {
+      "label": "乌云与雷电",
+      "text": "低音与快速音群令色彩骤暗，独奏线条变得急促。不要只等一个巨响，留意紧张怎样逐层累积；感受春天的明亮被短暂遮住，而不是彻底消失。"
+    },
+    {
+      "label": "鸟鸣回归与收束",
+      "text": "风暴过去后辨认高处熟悉的呼应，再等待开场齐奏回来。比较同一材料前后的感觉：经历阴影后，明亮是否更有重量？最后跟住全奏的明确落点。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+  "source": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga",
+  "credit": "小提琴：John Harrison；指挥：Robert Turizziani；Wichita State University Chamber Players，2000年2月6日现场未剪辑录音。",
+  "license": "CC BY-SA 4.0（录音）；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "timingNote": "完整录音实测215.28秒并全程解码通过。尚未取得与本演奏逐小节可靠对齐的校准结果，因此未填写sections[].start与timingAudio；不会用总时长均分代替校准。",
+  "sources": [
+    {
+      "label": "New Jersey Symphony：作品出版、十四行诗与标题音乐",
+      "url": "https://www.njsymphony.org/program_notes/detail/program-notes-vivaldis-the-four-seasons"
+    },
+    {
+      "label": "IMSLP：《和声与创意的试验》Op.8乐谱与作品目录",
+      "url": "https://imslp.org/wiki/Il_cimento_dell%27armonia_e_dell%27inventione,_Op.8_(Vivaldi,_Antonio)"
+    },
+    {
+      "label": "Commons：本页录音署名与许可",
+      "url": "https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_1_Spring_mvt_1_Allegro_-_John_Harrison_violin.oga"
+    }
+  ]
+}

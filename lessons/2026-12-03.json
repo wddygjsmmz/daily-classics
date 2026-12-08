@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "title": "女武神的骑行",
+  "original": "Die Walküre, WWV 86B: Act III Prelude “Ride of the Valkyries”",
+  "composer": "理查德·瓦格纳",
+  "latin": "Richard Wagner",
+  "period": "浪漫主义",
+  "genre": "乐剧管弦乐选段",
+  "duration": 339,
+  "summary": "先别急着把它当作电影配乐：听马蹄节奏如何从雾中聚集，铜管主题怎样把舞台上的女武神逐个召来。",
+  "articleTitle": "在号角响起之前，马群已经从远处逼近",
+  "article": [
+    "《女武神的骑行》不是一首独立交响诗，而是瓦格纳四联乐剧《尼伯龙根的指环》第二部《女武神》第三幕的开场。舞台上，女武神骑马穿越天空，把阵亡勇士带往瓦尔哈拉。今天常单独演出的管弦乐版本，把原本与舞台动作、随后歌声相连的一段切出来。",
+    "瓦格纳构思《指环》跨越多年，试图让诗、舞台、乐队与神话成为一个连续世界。1862年，部分选段已经在维也纳音乐会上出现；《女武神》全剧1870年在慕尼黑首演，完整四联剧则到1876年拜罗伊特才登台。熟悉旋律背后，是异常漫长的创作与制作过程。",
+    "开头并不立刻交出号角主题。弦乐与木管先形成起伏的附点节奏，像马蹄从远处聚集；当铜管奏出宽阔上行主题，声音突然获得方向和身份。随后主题层层叠加，乐队不是简单地越来越响，而是不断增加角色、音区和重量。",
+    "这里可认识“主导动机”的听法：短小材料与人物、物件或观念建立联系，并在剧情中变化。不要把它理解成机械标签；同一动机被不同乐器、和声和速度处理时，会显示戏剧关系的改变。“骑行”主题的力量也来自前方持续节奏的推动。",
+    "瓦格纳对后世歌剧、电影配乐与管弦乐写作影响巨大，同时其政治与反犹言论也不能被作品声望抹去。理解历史地位不等于替作曲家辩护；我们可以分析音乐技术，也保持对其思想遗产的清醒。",
+    "本录音为管弦乐选段，没有舞台视觉。正好借此训练耳朵：先听运动，再听主题；先辨别层次，再体会宏大。你可能感到兴奋或压迫，两者都来自同一套不断聚集的声响机制。"
+  ],
+  "about": "选段以持续骑行节奏开场，铜管主导动机逐步出现；中部通过调性、配器和主题叠加扩大规模，数次攀升后形成高潮，再向舞台后续过渡。原剧第三幕随后有女武神呼喊与声乐，本页录音为完整管弦乐选段。",
+  "sections": [
+    {
+      "label": "远处的马蹄",
+      "text": "开头先听附点节奏的起伏，不要急着等著名主题。分辨弦乐与木管如何让运动从模糊变清晰，体会距离被逐步压缩。"
+    },
+    {
+      "label": "铜管主题现身",
+      "text": "当圆号和铜管给出宽阔上行轮廓时，试着用手势描出它的弧线。比较主题与下方马蹄节奏：一个命名英雄形象，一个持续推进。"
+    },
+    {
+      "label": "女武神逐个聚集",
+      "text": "主题在不同音区和乐器间重现，织体越来越厚。不要只追音量，数一数每次增加了什么，感受力量来自叠加与接力。"
+    },
+    {
+      "label": "高潮与继续前进",
+      "text": "最高强度处仍有节奏向前冲。听铜管、弦乐和打击乐如何共同推向终点，并意识到这不是完整剧情结局，而是第三幕刚刚打开。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg",
+  "credit": "演奏与制作署名：Sphinxdutroène；文件按EFF Open Audio License发布。",
+  "license": "EFF Open Audio License 1.0（录音）；作品公有领域",
+  "licenseUrl": "https://web.archive.org/web/20160325010319/http://old.law.columbia.edu:80/cpc/openaudio/oa_lic.html",
+  "timingNote": "完整录音实测338.887秒并全程解码通过。未取得此演奏与总谱的可靠同步校准，故不填起点。",
+  "sources": [
+    {
+      "label": "洛杉矶爱乐：选段在《指环》与首演史中的位置",
+      "url": "https://www.laphil.com/works/die-walkuere-act-iii-ride-of-the-valkyries"
+    },
+    {
+      "label": "IMSLP：《女武神》总谱",
+      "url": "https://imslp.org/wiki/Die_Walk%C3%BCre,_WWV_86B_(Wagner,_Richard)"
+    },
+    {
+      "label": "Commons：本页录音与开放许可",
+      "url": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "title": "小步舞曲",
+  "original": "String Quintet in E major, Op. 11 No. 5, G. 275: III. Minuetto",
+  "composer": "路易吉·博凯里尼",
+  "latin": "Luigi Boccherini",
+  "period": "古典主义",
+  "genre": "弦乐五重奏 · 小步舞曲",
+  "duration": 217,
+  "summary": "这段熟悉旋律原来有两把大提琴。听礼仪般的舞步怎样在轻重、停顿与三声中段之间保持优雅。",
+  "articleTitle": "一首从五重奏里走出来的“小步舞曲”",
+  "article": [
+    "今天的旋律常以钢琴教材、钟声或影视配乐出现，仿佛它天生就是一首独立小品。其实它是博凯里尼1771年E大调弦乐五重奏Op.11 No.5、G.275的第三乐章。完整作品还有另外三个乐章；十九世纪的“著名小步舞曲”热潮，才让这一段频繁被单独改编。",
+    "博凯里尼生于意大利卢卡，是出色的大提琴家，后来长期在西班牙工作。他偏爱的弦乐五重奏配置不是多一把中提琴，而是两把小提琴、中提琴和两把大提琴。第二把大提琴让低声部既能稳住舞步，也能进入中声部对话，这种音色是独奏改编很难完整保留的。",
+    "小步舞曲源自三拍子宫廷舞。这里的优雅并非所有音都一样轻：旋律常在第一拍落脚，装饰音像小幅鞠躬，伴奏则留出空间。若只听“熟悉”，很容易忽略每句怎样通过重音和停顿塑造身体姿态。",
+    "中间的Trio段落换了材料和色彩，随后主段通常按传统返回。这个“主段—三声中段—主段”的布局，是古典时期套曲中常见的对称方式。回归不是复制带来的偷懒，而是让听者在离开后重新理解开头。",
+    "博凯里尼有时被简化为“写过一首小步舞曲的人”，这正说明名曲传播的两面：旋律让作曲家被记住，也遮住了他大量室内乐和对大提琴音色的探索。把它放回五重奏，就能听见一个比礼貌背景音乐更细腻的世界。",
+    "听赏时可以想象舞步，但不必复原某场具体宫廷舞会。关注第一拍、装饰音、声部接力和中段对比，优雅会从具体声音中生长出来。"
+  ],
+  "about": "E大调弦乐五重奏的第三乐章，Minuetto—Trio—Minuetto da capo的复三段结构；三拍子主段以装饰性旋律和轻巧伴奏构成，Trio改变音区与声部关系，随后主段回归。本录音为完整第三乐章。",
+  "sections": [
+    {
+      "label": "主段：第一拍上的礼仪",
+      "text": "轻点三拍，特别感受第一拍如何落脚。听装饰音与短停顿像鞠躬般改变线条，避免把旋律听成均匀的音乐盒。"
+    },
+    {
+      "label": "声部之间的接力",
+      "text": "把注意力从第一小提琴移向内声和低音。辨认两把大提琴带来的厚度，感受优雅依靠支撑与回应，而非单独一条旋律。"
+    },
+    {
+      "label": "Trio：换一间房说话",
+      "text": "材料和音色变得不同后，比较句子长度与重心。体会中段带来的亲密或阴影，让耳朵暂时离开最熟悉的旋律。"
+    },
+    {
+      "label": "主段回归",
+      "text": "熟悉主题回来时，不要立刻放松注意力。比较经过Trio后它显得更公开还是更从容，并跟住最后的礼貌收束。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Boccerini_Op11_n%C2%B05_G275_Satz3_Minuett.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Boccerini_Op11_n%C2%B05_G275_Satz3_Minuett.ogg",
+  "credit": "作品：Luigi Boccherini；录音来自FreePD，Commons标注CC0；文件未列出演奏者。",
+  "license": "CC0（录音）；作品公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "timingNote": "完整录音实测216.587秒并全程解码通过。由于文件未提供演奏版谱和反复处理说明，未填写同步时间。",
+  "sources": [
+    {
+      "label": "Chamber Music Society：作品编号、1771年与五重奏编制",
+      "url": "https://chambermusicsociety.org/cms-on-screen/digital-archive/2023/boccherini-quintet-in-e-major-for-two-violins-viola-and-two-cellos-g-275-op-11-no-5"
+    },
+    {
+      "label": "IMSLP：Op.11 No.5总谱",
+      "url": "https://imslp.org/wiki/String_Quintet_in_E_major,_G.275_(Boccherini,_Luigi)"
+    },
+    {
+      "label": "Commons：本页录音与CC0标记",
+      "url": "https://commons.wikimedia.org/wiki/File:Boccerini_Op11_n%C2%B05_G275_Satz3_Minuett.ogg"
+    }
+  ]
+}

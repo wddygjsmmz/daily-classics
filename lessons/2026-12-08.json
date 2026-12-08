@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "title": "木星：欢乐使者",
+  "original": "The Planets, Op. 32: IV. Jupiter, the Bringer of Jollity",
+  "composer": "古斯塔夫·霍尔斯特",
+  "latin": "Gustav Holst",
+  "period": "二十世纪早期",
+  "genre": "管弦乐组曲",
+  "duration": 480,
+  "summary": "它不是天文学纪录片，而是一幅占星性格肖像：听狂欢节奏如何让位给庄严赞歌，又重新旋转起来。",
+  "articleTitle": "从狂欢到赞歌：木星为什么能容纳两种快乐",
+  "article": [
+    "1913年，朋友克利福德·巴克斯让霍尔斯特接触占星学。作曲家随后以行星的占星性格而非天文景观为框架，在1914至1916年间写成《行星》。所以“木星，欢乐使者”不是描画巨大气态行星，而是在声音中塑造扩张、慷慨与庆典般的心理形象。",
+    "霍尔斯特既是学校教师，也当过职业长号手，研究梵文，还为业余音乐活动写作。他熟悉大编制管弦乐的震撼，也在意旋律是否能被人真正唱出来。《木星》把这两种经验并置：开头多组节奏同时旋转，铜管主题大步前进；中段却突然出现宽阔赞歌。",
+    "开头最值得听的不是单一旋律，而是多层节拍。快速弦乐音型、切分节奏与铜管短句互相错开，形成热闹却有秩序的广场。可把这种同时存在不同重音的现象理解为复节奏：身体会想跟拍，却很难只选一条线。",
+    "中段的Andante maestoso后来被霍尔斯特用于歌曲《我向你宣誓，我的祖国》，旋律也以“Thaxted”之名进入赞美诗传统。但在《行星》中，它没有歌词；宽广线条从狂欢内部生长，再由全乐队推向庄严顶点。熟悉后来的歌曲不应遮住这里原本的管弦乐语境。",
+    "《行星》1918年先以私人音乐会形式演出，1920年才有首次完整公开演出。作品把英国民歌兴趣、现代主义节奏和巨大配器结合起来，对后来的电影音乐影响深远。霍尔斯特本人却不喜欢它遮住自己的其他作品。",
+    "听到赞歌后，音乐并未停在纪念碑前；早先的运动返回，欢乐重新变得身体化。请比较两种快乐：一种跳跃、拥挤、带着笑声，另一种宽广、共同体式、近乎庄严。"
+  ],
+  "about": "《行星》第四乐章，依次包含Allegro giocoso的多层狂欢、若干主题轮换、Andante maestoso赞歌段、快速材料回归与辉煌尾声。大编制管弦乐通过节奏叠加、铜管与打击乐形成尺度。本页为美国空军乐队完整录音。",
+  "sections": [
+    {
+      "label": "旋转的开场",
+      "text": "先选一层快速弦乐跟随，再把注意力移向铜管重音。感受多个节奏同时存在，欢乐来自拥挤和弹性。"
+    },
+    {
+      "label": "主题轮换的庆典",
+      "text": "不同铜管和木管主题接连出现时，辨认音色而非死记旋律。听乐队怎样像人群分批进入，让规模不断扩大。"
+    },
+    {
+      "label": "庄严赞歌",
+      "text": "速度与步态变宽后，跟住长旋律的拱形。不要提前套入歌词，先感受和声、音域与配器如何把个人歌唱变成共同体声音。"
+    },
+    {
+      "label": "狂欢回归与终点",
+      "text": "快速材料回来时比较两种快乐的关系。留意赞歌留下的庄严如何改变尾声，最后跟随铜管与打击乐抵达明亮落点。"
+    }
+  ],
+  "audio": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Holst_The_Planets_Jupiter.ogg",
+  "source": "https://commons.wikimedia.org/wiki/File:Holst_The_Planets_Jupiter.ogg",
+  "credit": "演奏：United States Air Force Band；1998年录音。",
+  "license": "公有领域（美国政府乐队录音）；作品在美国公有领域",
+  "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "timingNote": "Commons元数据标明完整时长480.288秒。原始文件下载遇到Wikimedia临时限流，本次未能全程本地解码，故不填写同步时间。",
+  "sources": [
+    {
+      "label": "Gustav Holst官方专题站：《行星》的创作、占星背景与首演",
+      "url": "https://gustavholst.org/composition/the-planets-op-32-1914-16/"
+    },
+    {
+      "label": "柏林爱乐：乐章速度标记与首演资料",
+      "url": "https://www.berliner-philharmoniker.de/en/programme-notes/gustav-holst-the-planets/"
+    },
+    {
+      "label": "Commons：美国空军乐队录音与公有领域标记",
+      "url": "https://commons.wikimedia.org/wiki/File:Holst_The_Planets_Jupiter.ogg"
+    }
+  ]
+}
