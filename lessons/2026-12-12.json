@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-12",
+  "title": "《如鹿切慕溪水》",
+  "original": "Sicut cervus, PdPWV Mot183, IGP 88: I. Sicut cervus desiderat",
+  "composer": "乔瓦尼·皮耶路易吉·达·帕莱斯特里纳",
+  "latin": "Giovanni Pierluigi da Palestrina",
+  "period": "文艺复兴晚期",
+  "genre": "四声部无伴奏经文歌",
+  "duration": 130,
+  "summary": "四个声部没有伴奏，也没有谁永远站在前景：一句“如鹿切慕溪水”从男高音传向全体，展示文艺复兴复调如何让渴望既平静又迫切。",
+  "articleTitle": "当四个人各走自己的路，为什么仍像同一股水流",
+  "article": [
+    "帕莱斯特里纳的名字来自罗马附近的小城Palestrina。他少年时在罗马圣母大殿做唱诗班成员，成年后几乎一生都在教堂之间写作、排练和管理歌手，曾主持圣彼得大教堂的朱利亚小堂等重要乐团。我们今天常把他想成一位只写“完美规则”的大师，但他的日常其实很具体：要让几组真实的嗓音在回响很长的石造空间里唱清拉丁文，还要让每条旋律都有呼吸、有方向。",
+    "《Sicut cervus》取自《诗篇》第42篇开头：“如鹿切慕水泉，我的灵魂也这样切慕你，天主。”这段经文传统上与复活节守夜礼中的水和洗礼相连。帕莱斯特里纳去世于1594年，现存完整版本见于1604年在威尼斯出版的四声部经文歌集；作品究竟在哪一年、因哪一次具体委托写成，资料并不能确定。与其替他虚构某次灵感，不如从文本看见确凿的出发点：自然界的口渴，被诗人变成灵魂寻找归宿的比喻。",
+    "音乐没有器乐前奏。男高音先唱出“sicut cervus”的动机，女低音、女高音和男低音随后依次接过；每个人都像沿同一条山路错开几步出发。这种写法叫“模仿复调”：一个声部提出旋律，另一个声部在不同音高上回应。关键不在辨认谁是主角，而在听见同一想法如何穿过不同音色，逐渐把单独的声音编成连续水流。",
+    "唱到desiderat——“切慕”——时，节奏活动起来，旋律向上寻找目标；到fontes aquarum——“水泉”——长线条又展开。帕莱斯特里纳很少用突然的戏剧性停顿来画图，他让词义藏在声部运动里：上行像伸手，绵延的元音像尚未抵达。声部相遇时偶尔出现的紧张音程通常会平稳地向邻近音解决，这类“悬挂”让不协和音像一瞬间的牵挂，而不是冲撞。",
+    "经文的后半句以ita desiderat——“同样切慕”——回应前半句。音乐也把前面的动作重新组织：进入更紧密，动机更短，四条线之间的距离仿佛缩小。文本从“鹿”转向“我的灵魂”，听感便从观察一幅景象转为亲自发声；临近ad te, Deus——“向着你，天主”——时，声部屡次汇合又分开，最终共同抵达终止。这里的情感不是没有波澜的安详，而是愿望被秩序托住。",
+    "帕莱斯特里纳生活在宗教改革与天主教改革交锋的年代。后世流传着他用《教皇马切洛弥撒》“拯救教会复调”的故事，但证据和年代并不支持这种简单传奇；可以确认的是，他的写法确实兼顾多声部丰富性与文字清楚。后来理论家把这种均衡方式奉为stile antico，即“古风格”，巴赫、贝多芬、布鲁克纳等人都曾研究它，直到今天，音乐院校的对位课仍常从帕莱斯特里纳式声部进行学习。",
+    "本页听的是两部分作品中的第一部分，完整呈现一句诗篇经文；第二部分《Sitivit anima mea》不在这段录音中。第一次听时，可以放弃逐字追踪拉丁文，先数每次新声部进入；第二次再跟随“切慕”动机从松散到密集。若你听见平静，请同时注意平静如何被制造：不是四个人唱成一条线，而是四条不同的路不断靠近、避让，最后同意停在同一个地方。"
+  ],
+  "about": "四声部无伴奏经文歌，通常以SATB演唱，现代版本共约58小节。本页为第一部分“Sicut cervus desiderat”，文本分成彼此映照的两句：前半描写鹿寻找水泉，后半转为灵魂寻找天主。开头以男高音、女低音、女高音、男低音依次模仿进入；中段围绕desiderat与ad fontes展开较流动的线条；“ita desiderat”开启后半句并加紧模仿，末段在“ad te, Deus”上逐渐汇合、收束。这里不宜只用后来大小调功能理解，应更关注声部进行、调式色彩与悬挂音的准备和解决。",
+  "sections": [
+    {
+      "label": "男高音先开口：记住原始动机",
+      "start": 0,
+      "text": "录音开头有极短的现场静默，随后男高音独自提出“sicut cervus”。先记住它平稳起步、再转向的轮廓；不要急着等和弦，感受一个人的渴望如何从空旷教堂里出现。"
+    },
+    {
+      "label": "四声部到齐：同一想法变成水流",
+      "start": 13,
+      "text": "更多声部先后接入后，任选一个音色追踪几秒，再把注意力放回整体。听每条线虽有自己的起落，却会给别的声部让出空间；体会秩序带来的不是僵硬，而是从孤单到共同体的扩展。"
+    },
+    {
+      "label": "“切慕水泉”：节奏与线条向前",
+      "start": 35,
+      "text": "这里的音节变得更活跃，声部轮流唱desiderat与ad fontes。用手轻轻画上行弧线，留意目标音到来前的延迟；感受渴望不是突然爆发，而是在一次次接力中不断被延长。"
+    },
+    {
+      "label": "“同样切慕”：比喻转向人的内心",
+      "start": 55,
+      "text": "“ita desiderat”附近出现新的成批进入。比较它与开头：动机仍有亲缘关系，但声部更紧密。把注意力从“鹿与水”的画面转向“我的灵魂”，体会音乐怎样用结构上的对应完成意义上的转身。"
+    },
+    {
+      "label": "“我的灵魂”：悬挂音增加牵引",
+      "start": 81,
+      "text": "听较长音如何被别的声部擦过，先形成轻微紧张，再向邻近音松开。不要把不协和当成错误；试着在每次解决时呼气，感受克制的复调内部其实积存着越来越明确的愿望。"
+    },
+    {
+      "label": "“向着你，天主”：四条路共同落定",
+      "start": 106,
+      "text": "末段反复指向ad te, Deus。辨认声部如何一边继续模仿，一边逐渐延长音值并靠向共同终止；保持聆听直到教堂余响消失，体会抵达不是胜利式高潮，而是终于找到方向。"
+    }
+  ],
+  "audio": "https://s9.imslp.org/files/imglnks/usimg/1/1c/IMSLP578464-PMLP33511-Palestrina_%E2%80%93_Sicut_cervus_2015.mp3",
+  "timingAudio": "https://s9.imslp.org/files/imglnks/usimg/1/1c/IMSLP578464-PMLP33511-Palestrina_%E2%80%93_Sicut_cervus_2015.mp3",
+  "source": "https://imslp.org/wiki/Sicut_cervus_(Palestrina,_Giovanni_Pierluigi_da)",
+  "credit": "Cantores Carmeli Linz；指挥：Michael Stenov；2015年于奥地利林茨Karmelitenkirche现场录音；发布者Michael Stenov。",
+  "license": "CC BY-SA 4.0；作品本身已进入公有领域",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "timingNote": "段落时间按本页所选130.44秒现场录音逐段核对，并与58小节总谱中的模仿进入、‘desiderat/ad fontes’、‘ita desiderat’、‘anima mea’及‘ad te, Deus’位置对应；13、35、55、81、106秒为可辨认声部或歌词重心转换附近的近似边界，不按总时长平均分配，也不适用于其他演唱版本。",
+  "sources": [
+    {
+      "label": "IMSLP：PdPWV Mot183、IGP 88、1604年出版资料、总谱及本页录音许可",
+      "url": "https://imslp.org/wiki/Sicut_cervus_(Palestrina,_Giovanni_Pierluigi_da)"
+    },
+    {
+      "label": "Emmanuel Music：模仿复调、desiderat与ad fontes的词义处理",
+      "url": "https://www.emmanuelmusic.org/other-notes/palestrina-sicut-cervus"
+    },
+    {
+      "label": "Fifth Avenue Presbyterian Church：四声部进入顺序与悬挂音说明",
+      "url": "https://www.fapc.org/files/worship/2022_0206_Bulletin_February_6_1100_-_FINAL.pdf#page=7"
+    },
+    {
+      "label": "Columbia University Miller Theatre：反宗教改革语境、拯救复调传说与古风格影响",
+      "url": "https://www.millertheatre.com/program-notes/stile-antico-the-prince-of-music"
+    },
+    {
+      "label": "Treccani《意大利人物传记辞典》：帕莱斯特里纳生平与职业资料",
+      "url": "https://www.treccani.it/enciclopedia/pierluigi-da-palestrina-giovanni-detto-anche-il-palestrina_%28Dizionario-Biografico%29/"
+    },
+    {
+      "label": "《Sacred Music》研究：诗篇平行句与作品结构",
+      "url": "https://media.musicasacra.com/publications/sacredmusic/pdf/oldsm141-1.pdf#page=34"
+    }
+  ]
+}
