@@ -28,7 +28,11 @@ jobs:
             name=$(basename "$lesson" .json)
             target="audio/$name.mp3"
             if [[ -s "$target" ]]; then continue; fi
-            source=$(jq -er '.audio | select(startswith("https://upload.wikimedia.org/"))' "$lesson")
+            source=$(jq -r '.audio // empty' "$lesson")
+            if [[ "$source" != https://upload.wikimedia.org/* && ! "$source" =~ ^https://s[0-9]+\.imslp\.org/files/imglnks/ ]]; then
+              echo "Skipping unapproved audio host for $lesson"
+              continue
+            fi
             curl --fail --location --retry 4 --max-time 180 --user-agent 'DailyClassics/1.0 (https://github.com/wddygjsmmz/daily-classics)' "$source" -o "$RUNNER_TEMP/recording"
             ffmpeg -nostdin -loglevel error -y -i "$RUNNER_TEMP/recording" -vn -codec:a libmp3lame -q:a 5 -metadata artist="$(jq -r '.credit' "$lesson")" -metadata comment="$(jq -r '.license + " · " + .source' "$lesson")" "$target"
             ffprobe -v error -show_entries format=duration -of csv=p=0 "$target"
